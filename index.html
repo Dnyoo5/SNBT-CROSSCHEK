@@ -1,0 +1,1103 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roadmap Master UTBK 2026: Edisi Tanggal Lengkap</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <!-- Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #FDFBF7;
+            color: #333333;
+        }
+
+        /* Card & Layout Utils */
+        .card {
+            background-color: #FFFFFF;
+            border-radius: 12px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+            transition: transform 0.2s;
+        }
+
+        .card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+        }
+
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 500px;
+            margin: 0 auto;
+            height: 300px;
+        }
+
+        /* Tab Styles */
+        .hidden-tab {
+            display: none;
+        }
+
+        .active-tab-btn {
+            background-color: #5B85AA;
+            color: white;
+            border-color: #5B85AA;
+            box-shadow: 0 4px 6px -1px rgba(91, 133, 170, 0.3);
+        }
+
+        .inactive-tab-btn {
+            background-color: white;
+            color: #6B7280;
+            border: 1px solid #E5E7EB;
+        }
+
+        .inactive-tab-btn:hover {
+            background-color: #F3F4F6;
+            border-color: #D1D5DB;
+        }
+
+        /* Custom Checkbox */
+        .custom-checkbox input:checked+div {
+            background-color: #76A686;
+            border-color: #76A686;
+        }
+
+        .custom-checkbox input:checked+div svg {
+            display: block;
+        }
+
+        /* Topic Tags */
+        .tag-pu {
+            background: #E0F2FE;
+            color: #0369A1;
+        }
+
+        /* Sky Blue */
+        .tag-pk {
+            background: #DCFCE7;
+            color: #15803D;
+        }
+
+        /* Green */
+        .tag-pbm {
+            background: #FEF3C7;
+            color: #B45309;
+        }
+
+        /* Amber */
+        .tag-ppu {
+            background: #F3E8FF;
+            color: #7E22CE;
+        }
+
+        /* Purple */
+        .tag-lit {
+            background: #FFEDD5;
+            color: #C2410C;
+        }
+
+        /* Orange */
+        .tag-pm {
+            background: #FCE7F3;
+            color: #BE185D;
+        }
+
+        /* Pink */
+    </style>
+</head>
+
+<body class="antialiased selection:bg-blue-100 selection:text-blue-900">
+
+    <!-- Navigation -->
+    <nav class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-gray-100 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="flex items-center gap-2">
+                    <span class="text-2xl">🎓</span>
+                    <h1 class="font-bold text-xl tracking-tight text-gray-800 hidden sm:block">SNBT<span
+                            class="text-[#5B85AA]">Mastery</span></h1>
+                </div>
+                <!-- Menu -->
+                <div class="flex space-x-1 sm:space-x-4 text-xs sm:text-sm font-medium overflow-x-auto">
+                    <button onclick="scrollToSection('landscape')" class="px-2 py-1 hover:text-[#5B85AA]">1.
+                        Peta</button>
+                    <button onclick="scrollToSection('science')" class="px-2 py-1 hover:text-[#5B85AA]">2.
+                        Metode</button>
+                    <button onclick="scrollToSection('simulator')" class="px-2 py-1 hover:text-[#5B85AA]">3.
+                        Target</button>
+                    <button onclick="scrollToSection('schedule')" class="px-2 py-1 text-[#5B85AA] font-bold">4.
+                        Jadwal</button>
+                    <button onclick="scrollToSection('checklist')" class="px-2 py-1 hover:text-[#5B85AA]">5.
+                        Ceklis</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-10 space-y-20">
+
+        <!-- Hero -->
+        <header class="text-center space-y-6">
+            <div
+                class="inline-block px-4 py-1.5 rounded-full bg-blue-50 text-[#5B85AA] text-xs font-bold uppercase tracking-wider">
+                Edisi Lengkap UTBK 2026
+            </div>
+            <h2 class="text-4xl md:text-6xl font-extrabold text-gray-900 tracking-tight leading-tight">
+                Rencana Tempur <span class="text-[#5B85AA]">124 Hari</span>
+            </h2>
+            <p class="text-lg text-gray-600 max-w-2xl mx-auto">
+                Dari <strong>19 Desember 2025</strong> hingga <strong>21 April 2026</strong>. <br>
+                Setiap hari dihitung, setiap minggu ada targetnya.
+            </p>
+        </header>
+
+        <!-- 1. Peta Materi -->
+        <section id="landscape" class="scroll-mt-24">
+            <div class="flex items-center gap-4 mb-8">
+                <div class="h-10 w-1 bg-[#5B85AA] rounded-full"></div>
+                <div>
+                    <h3 class="text-2xl font-bold text-gray-800">1. Peta Medan Perang</h3>
+                    <p class="text-sm text-gray-500">Kenali musuhmu (Bobot Materi).</p>
+                </div>
+            </div>
+            <div class="grid md:grid-cols-2 gap-8 items-center card p-6">
+                <div class="flex justify-center">
+                    <div class="chart-container">
+                        <canvas id="snbtChart"></canvas>
+                    </div>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-xl border border-gray-100 h-full flex flex-col justify-center">
+                    <h4 class="text-lg font-bold text-[#5B85AA] mb-2" id="detail-title">Klik Diagram</h4>
+                    <p class="text-gray-600 text-sm mb-4" id="detail-desc">Pilih bagian diagram untuk melihat detail
+                        subtes.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. Sains Pembelajaran -->
+        <section id="science" class="scroll-mt-24">
+            <div class="flex items-center gap-4 mb-8">
+                <div class="h-10 w-1 bg-[#76A686] rounded-full"></div>
+                <div>
+                    <h3 class="text-2xl font-bold text-gray-800">2. Sains Pembelajaran</h3>
+                    <p class="text-sm text-gray-500">Melawan Lupa dengan Data.</p>
+                </div>
+            </div>
+            <div class="card p-6 md:p-8">
+                <div class="flex justify-between items-center mb-6">
+                    <h4 class="font-bold text-gray-700">Kurva Lupa (Forgetting Curve)</h4>
+                    <div class="flex bg-gray-100 p-1 rounded-lg">
+                        <button onclick="updateForgettingCurve('passive')" id="btn-passive"
+                            class="px-3 py-1.5 text-xs font-bold rounded shadow bg-white text-gray-800 transition">Cara
+                            Biasa</button>
+                        <button onclick="updateForgettingCurve('active')" id="btn-active"
+                            class="px-3 py-1.5 text-xs font-bold rounded text-gray-500 hover:text-gray-800 transition">Spaced
+                            Repetition</button>
+                    </div>
+                </div>
+                <div class="chart-container h-64 w-full">
+                    <canvas id="learningCurveChart"></canvas>
+                </div>
+                <p class="mt-4 text-sm text-center text-gray-500" id="method-desc">Tanpa review, 70% materi hilang dalam
+                    24 jam.</p>
+            </div>
+        </section>
+
+        <!-- 3. Simulator Skor -->
+        <section id="simulator" class="scroll-mt-24">
+            <div class="flex items-center gap-4 mb-8">
+                <div class="h-10 w-1 bg-[#D98471] rounded-full"></div>
+                <div>
+                    <h3 class="text-2xl font-bold text-gray-800">3. Simulator Skor</h3>
+                    <p class="text-sm text-gray-500">Hitung target realistis kamu.</p>
+                </div>
+            </div>
+            <div class="bg-gradient-to-r from-[#5B85AA] to-[#475569] rounded-2xl p-8 text-white shadow-xl">
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div class="space-y-6">
+                        <div>
+                            <label class="text-sm font-medium text-blue-100">Target Skor Rata-rata</label>
+                            <input type="range" id="scoreTarget" min="300" max="800" value="650"
+                                class="w-full mt-2 h-2 bg-white/30 rounded-lg cursor-pointer accent-white">
+                            <div class="flex justify-between text-xs mt-2 text-blue-100">
+                                <span>300</span>
+                                <span class="font-bold text-lg" id="scoreValue">650</span>
+                                <span>800</span>
+                            </div>
+                        </div>
+                        <div
+                            class="bg-white text-gray-800 rounded-xl p-6 flex flex-col items-center justify-center text-center">
+                            <p class="text-xs uppercase tracking-wide font-bold text-gray-400">Target Benar Per Subtes
+                            </p>
+                            <div class="text-5xl font-extrabold text-[#5B85AA] my-2">
+                                <span id="correctAnswers">14</span><span class="text-2xl text-gray-300">/20</span>
+                            </div>
+                            <div class="w-full bg-gray-100 rounded-full h-3 mt-2 overflow-hidden">
+                                <div id="progressBar" class="bg-[#76A686] h-full transition-all duration-500"
+                                    style="width: 70%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. JADWAL HARIAN DETIL -->
+        <section id="schedule" class="scroll-mt-24">
+            <div class="mb-8 mt-12">
+                <div class="flex items-center gap-4 mb-4">
+                    <div class="h-10 w-1 bg-gray-800 rounded-full"></div>
+                    <div>
+                        <h3 class="text-2xl font-bold text-gray-800">4. Kalender Tempur Harian</h3>
+                        <p class="text-sm text-gray-500">124 Hari Eksekusi. <span class="font-bold text-[#D98471]">Ada
+                                tanggalnya, jangan sampai lolos.</span></p>
+                    </div>
+                </div>
+
+                <!-- Tab Buttons -->
+                <div class="flex flex-wrap gap-2 mb-6">
+                    <button onclick="switchTab('phase1')" id="tab-phase1"
+                        class="active-tab-btn px-4 py-3 rounded-lg font-bold text-sm flex-1 md:flex-none transition-all text-left md:text-center">
+                        Fase 1: Fondasi<br><span class="text-xs font-normal opacity-90">19 Des - 15 Jan</span>
+                    </button>
+                    <button onclick="switchTab('phase2')" id="tab-phase2"
+                        class="inactive-tab-btn px-4 py-3 rounded-lg font-bold text-sm flex-1 md:flex-none transition-all text-left md:text-center">
+                        Fase 2: Akselerasi<br><span class="text-xs font-normal opacity-90">16 Jan - 12 Feb</span>
+                    </button>
+                    <button onclick="switchTab('phase3')" id="tab-phase3"
+                        class="inactive-tab-btn px-4 py-3 rounded-lg font-bold text-sm flex-1 md:flex-none transition-all text-left md:text-center">
+                        Fase 3: Mastery<br><span class="text-xs font-normal opacity-90">13 Feb - 26 Mar</span>
+                    </button>
+                    <button onclick="switchTab('phase4')" id="tab-phase4"
+                        class="inactive-tab-btn px-4 py-3 rounded-lg font-bold text-sm flex-1 md:flex-none transition-all text-left md:text-center">
+                        Fase 4: Final<br><span class="text-xs font-normal opacity-90">27 Mar - 21 Apr</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Schedule Container -->
+            <div id="schedule-content-container" class="space-y-6">
+                <!-- Content will be injected by JS based on Phase -->
+            </div>
+        </section>
+
+        <!-- 5. Checklist -->
+        <section id="checklist" class="scroll-mt-24">
+            <div class="bg-[#FDFBF7] border-t-4 border-[#76A686] rounded-xl p-8 shadow-sm">
+                <div class="flex justify-between items-center mb-6">
+                    <div>
+                        <h3 class="text-2xl font-bold text-gray-800">5. Checklist Fundamental</h3>
+                        <p class="text-sm text-gray-500">Tandai materi yang sudah kamu kuasai.</p>
+                    </div>
+                    <div class="text-right">
+                        <span class="text-3xl font-bold text-[#76A686]" id="total-progress-text">0%</span>
+                    </div>
+                </div>
+
+                <!-- Progress Bar -->
+                <div class="w-full bg-gray-200 rounded-full h-2 mb-8">
+                    <div id="total-progress-bar" class="bg-[#76A686] h-2 rounded-full transition-all duration-500"
+                        style="width: 0%"></div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="checklist-grid">
+                    <!-- JS will fill this -->
+                </div>
+
+                <div class="mt-8 text-center">
+                    <button onclick="resetChecklist()" class="text-xs text-red-400 hover:underline">Reset
+                        Progress</button>
+                </div>
+            </div>
+        </section>
+
+        <footer class="text-center text-gray-400 text-sm mt-20 pb-10 border-t pt-8">
+            <p>© 2024 SNBT Mastery. Konsistensi adalah kunci.</p>
+        </footer>
+    </main>
+
+    <!-- JAVASCRIPT LOGIC -->
+    <script>
+        // --- DATA JADWAL HARIAN DETIL (DENGAN TANGGAL) ---
+        const scheduleData = {
+            phase1: [{
+                    title: "Minggu 1: Logika Dasar (19 - 25 Des 2025)",
+                    desc: "Membangun fondasi berpikir logis dan hitungan cepat.",
+                    days: [{
+                            day: "Jumat 19",
+                            tag: "PU",
+                            topic: "Pola Bilangan & Gambar",
+                            task: "Start Belajar! Latihan deret angka dan rotasi gambar."
+                        },
+                        {
+                            day: "Sabtu 20",
+                            tag: "TO",
+                            topic: "TO Diagnostik (Tanpa Belajar)",
+                            task: "Ukur kemampuan awalmu apa adanya."
+                        },
+                        {
+                            day: "Minggu 21",
+                            tag: "EVAL",
+                            topic: "Analisis Diagnostik",
+                            task: "Catat subtes terlemahmu."
+                        },
+                        {
+                            day: "Senin 22",
+                            tag: "PU",
+                            topic: "Logika Proposisi",
+                            task: "Tabel kebenaran (Jika-Maka)."
+                        },
+                        {
+                            day: "Selasa 23",
+                            tag: "PK",
+                            topic: "Operasi Bilangan",
+                            task: "Drilling hitungan cepat (Pecahan/Desimal)."
+                        },
+                        {
+                            day: "Rabu 24",
+                            tag: "PU",
+                            topic: "Silogisme",
+                            task: "Penarikan kesimpulan (Modus Ponens/Tollens)."
+                        },
+                        {
+                            day: "Kamis 25",
+                            tag: "PK",
+                            topic: "Eksponen & Akar",
+                            task: "Sifat-sifat pangkat."
+                        }
+                    ]
+                },
+                {
+                    title: "Minggu 2: Aljabar & PBM (26 Des - 1 Jan 2026)",
+                    desc: "Matematika variabel dan tata bahasa Indonesia.",
+                    days: [{
+                            day: "Jumat 26",
+                            tag: "PK",
+                            topic: "Aljabar Linear",
+                            task: "Substitusi & Eliminasi."
+                        },
+                        {
+                            day: "Sabtu 27",
+                            tag: "TO",
+                            topic: "TO Parsial (PK & PBM)",
+                            task: "Fokus akurasi, bukan kecepatan."
+                        },
+                        {
+                            day: "Minggu 28",
+                            tag: "EVAL",
+                            topic: "Evaluasi Mingguan",
+                            task: "Cek kesalahan aljabar."
+                        },
+                        {
+                            day: "Senin 29",
+                            tag: "PBM",
+                            topic: "Ide Pokok",
+                            task: "Teknik Skimming paragraf."
+                        },
+                        {
+                            day: "Selasa 30",
+                            tag: "PK",
+                            topic: "Pertidaksamaan",
+                            task: "Garis bilangan."
+                        },
+                        {
+                            day: "Rabu 31",
+                            tag: "PBM",
+                            topic: "Kalimat Efektif",
+                            task: "Analisis SPOK."
+                        },
+                        {
+                            day: "Kamis 01",
+                            tag: "REST",
+                            topic: "Tahun Baru",
+                            task: "Istirahat setengah hari, review sore."
+                        }
+                    ]
+                },
+                {
+                    title: "Minggu 3: Fungsi & PPU (2 - 8 Jan 2026)",
+                    desc: "Memperdalam fungsi matematika dan logika bahasa.",
+                    days: [{
+                            day: "Jumat 02",
+                            tag: "PK",
+                            topic: "Fungsi Kuadrat",
+                            task: "Grafik parabola & diskriminan."
+                        },
+                        {
+                            day: "Sabtu 03",
+                            tag: "TO",
+                            topic: "TO Parsial (PK & PPU)",
+                            task: "Latihan manajemen waktu."
+                        },
+                        {
+                            day: "Minggu 04",
+                            tag: "EVAL",
+                            topic: "Evaluasi",
+                            task: "-"
+                        },
+                        {
+                            day: "Senin 05",
+                            tag: "PPU",
+                            topic: "Makna Kata",
+                            task: "Sinonim/Antonim dalam konteks."
+                        },
+                        {
+                            day: "Selasa 06",
+                            tag: "PK",
+                            topic: "Statistika Dasar",
+                            task: "Mean, Median, Modus data tunggal."
+                        },
+                        {
+                            day: "Rabu 07",
+                            tag: "PPU",
+                            topic: "Konjungsi",
+                            task: "Kata sambung antar kalimat."
+                        },
+                        {
+                            day: "Kamis 08",
+                            tag: "PPU",
+                            topic: "Imbuhan",
+                            task: "Afiksasi dan pembentukan kata."
+                        }
+                    ]
+                },
+                {
+                    title: "Minggu 4: Review Fase 1 (9 - 15 Jan 2026)",
+                    desc: "Konsolidasi sebelum masuk materi berat.",
+                    days: [{
+                            day: "Jumat 09",
+                            tag: "PU",
+                            topic: "Penalaran Analitis",
+                            task: "Soal urutan duduk/posisi."
+                        },
+                        {
+                            day: "Sabtu 10",
+                            tag: "TO",
+                            topic: "TO FULL SET PERTAMA",
+                            task: "Simulasi kondisi ujian asli (TPS)."
+                        },
+                        {
+                            day: "Minggu 11",
+                            tag: "EVAL",
+                            topic: "Analisis Skor Total",
+                            task: "Tentukan strategi Fase 2."
+                        },
+                        {
+                            day: "Senin 12",
+                            tag: "PK",
+                            topic: "Drilling Aljabar",
+                            task: "Latihan 20 soal campuran."
+                        },
+                        {
+                            day: "Selasa 13",
+                            tag: "PBM",
+                            topic: "PUEBI (Tanda Baca)",
+                            task: "Koma, titik dua, huruf miring."
+                        },
+                        {
+                            day: "Rabu 14",
+                            tag: "MIX",
+                            topic: "Simulasi TPS Kecil",
+                            task: "4 Subtes TPS @5 soal."
+                        },
+                        {
+                            day: "Kamis 15",
+                            tag: "REST",
+                            topic: "Review Ringan",
+                            task: "Persiapan mental Fase 2."
+                        }
+                    ]
+                }
+            ],
+            phase2: [{
+                    title: "Minggu 5: Literasi & PM (16 - 22 Jan 2026)",
+                    desc: "Masuk ke soal bacaan panjang dan cerita.",
+                    days: [{
+                            day: "Jumat 16",
+                            tag: "LIT",
+                            topic: "Lit. Indo: Scanning",
+                            task: "Mencari informasi spesifik cepat."
+                        },
+                        {
+                            day: "Sabtu 17",
+                            tag: "TO",
+                            topic: "TO Fokus Literasi & PM",
+                            task: "Latih ketahanan membaca."
+                        },
+                        {
+                            day: "Minggu 18",
+                            tag: "EVAL",
+                            topic: "Bedah Soal Cerita",
+                            task: "-"
+                        },
+                        {
+                            day: "Senin 19",
+                            tag: "PM",
+                            topic: "Aritmatika Sosial",
+                            task: "Untung, rugi, diskon."
+                        },
+                        {
+                            day: "Selasa 20",
+                            tag: "LIT",
+                            topic: "Lit. Ing: Main Idea",
+                            task: "Topic sentence identification."
+                        },
+                        {
+                            day: "Rabu 21",
+                            tag: "PM",
+                            topic: "Perbandingan",
+                            task: "Senilai & Berbalik nilai."
+                        },
+                        {
+                            day: "Kamis 22",
+                            tag: "LIT",
+                            topic: "Lit. Ing: Specific Info",
+                            task: "5W1H questions."
+                        }
+                    ]
+                },
+                {
+                    title: "Minggu 6: Geometri & Analisis (23 - 29 Jan 2026)",
+                    desc: "Visualisasi ruang dan teks mendalam.",
+                    days: [{
+                            day: "Jumat 23",
+                            tag: "PK",
+                            topic: "Geometri Datar",
+                            task: "Luas & Keliling (Segitiga/Lingkaran)."
+                        },
+                        {
+                            day: "Sabtu 24",
+                            tag: "TO",
+                            topic: "TO Campuran",
+                            task: "Fokus Geometri & Bacaan."
+                        },
+                        {
+                            day: "Minggu 25",
+                            tag: "EVAL",
+                            topic: "Evaluasi",
+                            task: "-"
+                        },
+                        {
+                            day: "Senin 26",
+                            tag: "LIT",
+                            topic: "Lit. Indo: Makna Tersirat",
+                            task: "Opini & Keberpihakan penulis."
+                        },
+                        {
+                            day: "Selasa 27",
+                            tag: "PK",
+                            topic: "Sudut & Garis",
+                            task: "Hubungan antar sudut."
+                        },
+                        {
+                            day: "Rabu 28",
+                            tag: "LIT",
+                            topic: "Lit. Ing: Inference",
+                            task: "Kesimpulan logis."
+                        },
+                        {
+                            day: "Kamis 29",
+                            tag: "PM",
+                            topic: "Jarak, Waktu, Kecepatan",
+                            task: "Soal susul-menyusul."
+                        }
+                    ]
+                },
+                {
+                    title: "Minggu 7: Peluang & Data (30 Jan - 5 Feb 2026)",
+                    desc: "Analisis data statistik dan kemungkinan.",
+                    days: [{
+                            day: "Jumat 30",
+                            tag: "PK",
+                            topic: "Peluang & Kombinatorika",
+                            task: "Permutasi/Kombinasi."
+                        },
+                        {
+                            day: "Sabtu 31",
+                            tag: "TO",
+                            topic: "TO Full Set Kedua",
+                            task: "Cek progres skor."
+                        },
+                        {
+                            day: "Minggu 01",
+                            tag: "EVAL",
+                            topic: "Evaluasi Besar",
+                            task: "-"
+                        },
+                        {
+                            day: "Senin 02",
+                            tag: "PM",
+                            topic: "Analisis Grafik",
+                            task: "Interpretasi tabel/diagram."
+                        },
+                        {
+                            day: "Selasa 03",
+                            tag: "PK",
+                            topic: "Geometri Ruang",
+                            task: "Volume bangun ruang."
+                        },
+                        {
+                            day: "Rabu 04",
+                            tag: "LIT",
+                            topic: "Teks Panjang (Gabungan)",
+                            task: "Latihan fokus 500+ kata."
+                        },
+                        {
+                            day: "Kamis 05",
+                            tag: "MIX",
+                            topic: "Drilling PM",
+                            task: "Soal cerita kompleks."
+                        }
+                    ]
+                },
+                {
+                    title: "Minggu 8: Matriks & Konsolidasi (6 - 12 Feb 2026)",
+                    desc: "Menutup materi yang tertinggal.",
+                    days: [{
+                            day: "Jumat 06",
+                            tag: "PK",
+                            topic: "Matriks",
+                            task: "Operasi dasar & Determinan."
+                        },
+                        {
+                            day: "Sabtu 07",
+                            tag: "TO",
+                            topic: "TO Parsial (Topik Lemah)",
+                            task: "Perbaiki kelemahan spesifik."
+                        },
+                        {
+                            day: "Minggu 08",
+                            tag: "EVAL",
+                            topic: "Persiapan Mastery",
+                            task: "-"
+                        },
+                        {
+                            day: "Senin 09",
+                            tag: "MIX",
+                            topic: "Review Literasi",
+                            task: "2 teks Indo, 2 teks Inggris."
+                        },
+                        {
+                            day: "Selasa 10",
+                            tag: "PU",
+                            topic: "Review Logika",
+                            task: "Cek ulang materi W1."
+                        },
+                        {
+                            day: "Rabu 11",
+                            tag: "PBM",
+                            topic: "Review PUEBI",
+                            task: "Mantapkan tanda baca."
+                        },
+                        {
+                            day: "Kamis 12",
+                            tag: "ALL",
+                            topic: "Kilas Balik",
+                            task: "Review catatan rumus."
+                        }
+                    ]
+                }
+            ],
+            phase3: [{
+                    title: "Minggu 9-10: Drilling Speed (13 - 26 Feb 2026)",
+                    desc: "Fokus kecepatan (Time Attack).",
+                    days: [{
+                            day: "Senin-Jumat",
+                            tag: "DRILL",
+                            topic: "Latihan Time Attack",
+                            task: "Kerjakan 20 soal dalam 15-20 menit setiap hari."
+                        },
+                        {
+                            day: "Sabtu 14/21",
+                            tag: "TO",
+                            topic: "TO FULL SET (Ketat)",
+                            task: "Tanpa toleransi waktu."
+                        },
+                        {
+                            day: "Minggu 15/22",
+                            tag: "EVAL",
+                            topic: "Analisis Skipping",
+                            task: "Belajar merelakan soal sulit."
+                        }
+                    ]
+                },
+                {
+                    title: "Minggu 11-12: Bedah Soal Asli (27 Feb - 12 Mar 2026)",
+                    desc: "Mengenali pola soal tahun lalu.",
+                    days: [{
+                            day: "Senin-Jumat",
+                            tag: "ASLI",
+                            topic: "Soal Asli Tahun 2023-2025",
+                            task: "Cari pola soal yang berulang."
+                        },
+                        {
+                            day: "Sabtu 28/07",
+                            tag: "TO",
+                            topic: "TO FULL SET",
+                            task: "Simulasi skor akhir."
+                        },
+                        {
+                            day: "Minggu 01/08",
+                            tag: "EVAL",
+                            topic: "Finalisasi Strategi",
+                            task: "Urutan pengerjaan soal."
+                        }
+                    ]
+                },
+                {
+                    title: "Minggu 13-14: Mastery & Tambal Sulam (13 - 26 Mar 2026)",
+                    desc: "Memastikan tidak ada materi yang bolong.",
+                    days: [{
+                            day: "Senin-Jumat",
+                            tag: "FIX",
+                            topic: "Fokus Subtes Terlemah",
+                            task: "Gunakan data TO untuk memperbaiki 1 subtes terburuk."
+                        },
+                        {
+                            day: "Sabtu 14/21",
+                            tag: "TO",
+                            topic: "TO FULL SET",
+                            task: "Jaga ritme."
+                        },
+                        {
+                            day: "Minggu",
+                            tag: "REST",
+                            topic: "Istirahat Mental",
+                            task: "Jangan burnout."
+                        }
+                    ]
+                }
+            ],
+            phase4: [{
+                    title: "Minggu 15-16: Tapering (27 Mar - 12 Apr 2026)",
+                    desc: "Menjaga kondisi, kurangi intensitas berat.",
+                    days: [{
+                            day: "Senin-Jumat",
+                            tag: "LIGHT",
+                            topic: "Review Ringan (1-2 Jam)",
+                            task: "Baca rangkuman, jaga tidur, jaga makan."
+                        },
+                        {
+                            day: "Sabtu 04/11",
+                            tag: "TO",
+                            topic: "TO Simulasi Akhir",
+                            task: "Hanya untuk menjaga 'sense of exam'."
+                        },
+                        {
+                            day: "Minggu",
+                            tag: "REST",
+                            topic: "Full Rest",
+                            task: "Refreshing."
+                        }
+                    ]
+                },
+                {
+                    title: "HELL WEEK (13 - 19 April 2026)",
+                    desc: "Simulasi Marathon (Puncak Performa).",
+                    days: [{
+                            day: "Senin 13",
+                            tag: "SIM",
+                            topic: "FULL TO (Pagi)",
+                            task: "Jam 07.00 - Selesai. Kondisi Real."
+                        },
+                        {
+                            day: "Selasa 14",
+                            tag: "REV",
+                            topic: "Review Santai",
+                            task: "Bedah TO Senin."
+                        },
+                        {
+                            day: "Rabu 15",
+                            tag: "SIM",
+                            topic: "FULL TO (Siang)",
+                            task: "Jam 13.00 - Selesai."
+                        },
+                        {
+                            day: "Kamis 16",
+                            tag: "REV",
+                            topic: "Review Santai",
+                            task: "Bedah TO Rabu."
+                        },
+                        {
+                            day: "Jumat 17",
+                            tag: "SIM",
+                            topic: "FULL TO (Pagi)",
+                            task: "Simulasi Final."
+                        },
+                        {
+                            day: "Sabtu 18",
+                            tag: "REST",
+                            topic: "STOP BELAJAR",
+                            task: "Cek lokasi, siapkan dokumen."
+                        },
+                        {
+                            day: "Minggu 19",
+                            tag: "ZEN",
+                            topic: "MEDITASI",
+                            task: "Dilarang belajar. Tidur awal."
+                        },
+                        {
+                            day: "Selasa 21",
+                            tag: "WIN",
+                            topic: "HARI H UTBK",
+                            task: "Good Luck!"
+                        }
+                    ]
+                }
+            ]
+        };
+
+        // --- RENDER JADWAL ---
+        function getTagColor(tag) {
+            const map = {
+                'PU': 'bg-blue-100 text-blue-800',
+                'PK': 'bg-green-100 text-green-800',
+                'PBM': 'bg-yellow-100 text-yellow-800',
+                'PPU': 'bg-purple-100 text-purple-800',
+                'LIT': 'bg-orange-100 text-orange-800',
+                'PM': 'bg-pink-100 text-pink-800',
+                'TO': 'bg-gray-800 text-white',
+                'EVAL': 'bg-red-100 text-red-800',
+                'MIX': 'bg-indigo-100 text-indigo-800',
+                'ASLI': 'bg-teal-100 text-teal-800',
+                'SIM': 'bg-red-600 text-white',
+                'WIN': 'bg-blue-600 text-white'
+            };
+            return map[tag] || 'bg-gray-100 text-gray-800';
+        }
+
+        function renderSchedule(phaseId) {
+            const container = document.getElementById('schedule-content-container');
+            const data = scheduleData[phaseId];
+
+            let html = '';
+
+            data.forEach((week, idx) => {
+                html += `
+                <div class="card p-0 overflow-hidden border border-gray-100">
+                    <div class="bg-gray-50 p-4 border-b border-gray-100 flex flex-col md:flex-row md:items-center justify-between gap-2">
+                        <div>
+                            <h4 class="font-bold text-gray-800 text-lg">${week.title}</h4>
+                            <p class="text-sm text-gray-500">${week.desc}</p>
+                        </div>
+                    </div>
+                    <div class="divide-y divide-gray-100">
+                `;
+
+                week.days.forEach(day => {
+                    const tagClass = getTagColor(day.tag);
+                    html += `
+                        <div class="p-4 hover:bg-gray-50 transition-colors flex flex-col sm:flex-row gap-3 sm:items-center">
+                            <div class="w-24 flex-shrink-0 font-bold text-gray-700 text-sm">${day.day}</div>
+                            <div class="flex-shrink-0">
+                                <span class="px-2 py-1 rounded text-xs font-bold ${tagClass}">${day.tag}</span>
+                            </div>
+                            <div class="flex-grow">
+                                <p class="font-semibold text-gray-800 text-sm">${day.topic}</p>
+                                <p class="text-xs text-gray-500">${day.task}</p>
+                            </div>
+                        </div>
+                    `;
+                });
+
+                html += `</div></div>`;
+            });
+
+            container.innerHTML = html;
+        }
+
+        // --- LOGIC TAB SWITCHING ---
+        function switchTab(phase) {
+            ['phase1', 'phase2', 'phase3', 'phase4'].forEach(p => {
+                const btn = document.getElementById(`tab-${p}`);
+                if (p === phase) {
+                    btn.classList.remove('inactive-tab-btn');
+                    btn.classList.add('active-tab-btn');
+                } else {
+                    btn.classList.add('inactive-tab-btn');
+                    btn.classList.remove('active-tab-btn');
+                }
+            });
+            renderSchedule(phase);
+        }
+
+        // --- CHECKLIST LOGIC ---
+        const checklistData = {
+            "Penalaran Umum (PU)": ["Logika Proposisi", "Silogisme", "Pola Bilangan", "Pola Gambar",
+                "Penalaran Analitis"
+            ],
+            "Pengetahuan Kuantitatif (PK)": ["Bilangan (Bulat/Pecahan)", "Aljabar Linear", "Pertidaksamaan",
+                "Fungsi & Grafik", "Statistika Dasar", "Geometri Datar", "Peluang", "Matriks"
+            ],
+            "PBM & PPU": ["Ide Pokok", "Kalimat Efektif", "PUEBI (Tanda Baca)", "Makna Kata", "Konjungsi",
+                "Imbuhan", "Simpulan Teks"
+            ],
+            "Literasi & PM": ["Scanning/Skimming", "Main Idea (Inggris)", "Makna Tersirat", "Aritmatika Sosial",
+                "Perbandingan", "Kecepatan/Jarak", "Analisis Grafik"
+            ]
+        };
+
+        function renderChecklist() {
+            const container = document.getElementById('checklist-grid');
+            const saved = JSON.parse(localStorage.getItem('snbt_2026_check')) || {};
+            let html = '';
+            let totalItems = 0;
+            let checkedItems = 0;
+
+            for (const [cat, items] of Object.entries(checklistData)) {
+                html +=
+                    `<div class="bg-white p-5 rounded-lg border border-gray-100 shadow-sm"><h5 class="font-bold text-[#5B85AA] mb-3 border-b pb-2">${cat}</h5><div class="space-y-3">`;
+                items.forEach(item => {
+                    const id = item.replace(/\s/g, '');
+                    const isChecked = saved[id] ? 'checked' : '';
+                    if (isChecked) checkedItems++;
+                    totalItems++;
+                    html += `
+                        <label class="flex items-start cursor-pointer custom-checkbox group">
+                            <input type="checkbox" id="${id}" class="hidden" onchange="toggleCheck('${id}')" ${isChecked}>
+                            <div class="w-4 h-4 border-2 border-gray-300 rounded flex items-center justify-center mr-2 mt-0.5 group-hover:border-[#5B85AA] transition-colors"><svg class="w-3 h-3 text-white hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg></div>
+                            <span class="text-sm text-gray-600 group-hover:text-gray-900 select-none">${item}</span>
+                        </label>`;
+                });
+                html += `</div></div>`;
+            }
+            container.innerHTML = html;
+
+            const pct = totalItems === 0 ? 0 : Math.round((checkedItems / totalItems) * 100);
+            document.getElementById('total-progress-bar').style.width = `${pct}%`;
+            document.getElementById('total-progress-text').innerText = `${pct}%`;
+        }
+
+        function toggleCheck(id) {
+            const saved = JSON.parse(localStorage.getItem('snbt_2026_check')) || {};
+            if (document.getElementById(id).checked) saved[id] = true;
+            else delete saved[id];
+            localStorage.setItem('snbt_2026_check', JSON.stringify(saved));
+            renderChecklist();
+        }
+
+        function resetChecklist() {
+            if (confirm('Reset semua progress?')) {
+                localStorage.removeItem('snbt_2026_check');
+                renderChecklist();
+            }
+        }
+
+        // --- INIT ---
+        window.onload = function () {
+            switchTab('phase1'); // Load schedule
+            renderChecklist(); // Load checklist
+
+            // Init Chart
+            new Chart(document.getElementById('snbtChart').getContext('2d'), {
+                type: 'doughnut',
+                data: {
+                    labels: ['PU', 'PK', 'PM', 'PBM', 'PPU', 'Lit Indo', 'Lit Ing'],
+                    datasets: [{
+                        data: [15, 15, 20, 10, 10, 15, 15],
+                        backgroundColor: ['#E0F2FE', '#DCFCE7', '#FCE7F3', '#FEF3C7', '#F3E8FF',
+                            '#FFEDD5', '#FFEDD5'
+                        ],
+                        borderWidth: 0
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: {
+                            display: false
+                        }
+                    },
+                    onClick: (e, el) => {
+                        if (el.length > 0) document.getElementById('detail-title').innerText =
+                            "Fokus: " + el[0].element.$context.raw + "% Bobot";
+                    }
+                }
+            });
+
+            // Init Simulator
+            updateScoreSimulator(650);
+        };
+
+        // --- HELPER FUNCTIONS ---
+        function updateScoreSimulator(score) {
+            document.getElementById('scoreValue').innerText = score;
+            let p = score <= 300 ? 10 : score >= 800 ? 100 : ((score - 300) / 500) * 90 + 10;
+            document.getElementById('correctAnswers').innerText = Math.round((p / 100) * 20);
+            document.getElementById('progressBar').style.width = p + "%";
+        }
+        document.getElementById('scoreTarget').addEventListener('input', (e) => updateScoreSimulator(e.target.value));
+
+        function setScore(v) {
+            document.getElementById('scoreTarget').value = v;
+            updateScoreSimulator(v);
+        }
+
+        let learningChart;
+
+        function updateForgettingCurve(mode) {
+            const ctx = document.getElementById('learningCurveChart').getContext('2d');
+            const data = mode === 'active' ? [100, 80, 90, 85, 95, 90] : [100, 30, 20, 10, 8, 5];
+            const color = mode === 'active' ? '#76A686' : '#D98471';
+
+            document.getElementById('btn-active').className = mode === 'active' ?
+                "px-3 py-1.5 text-xs font-bold rounded shadow bg-white text-gray-800 transition" :
+                "px-3 py-1.5 text-xs font-bold rounded text-gray-500 hover:text-gray-800 transition";
+            document.getElementById('btn-passive').className = mode === 'passive' ?
+                "px-3 py-1.5 text-xs font-bold rounded shadow bg-white text-gray-800 transition" :
+                "px-3 py-1.5 text-xs font-bold rounded text-gray-500 hover:text-gray-800 transition";
+
+            if (learningChart) learningChart.destroy();
+            learningChart = new Chart(ctx, {
+                type: 'line',
+                data: {
+                    labels: ['H1', 'H2', 'H3', 'H6', 'H7', 'H14'],
+                    datasets: [{
+                        label: 'Ingatan %',
+                        data: data,
+                        borderColor: color,
+                        tension: 0.4,
+                        fill: true,
+                        backgroundColor: color + '20'
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    scales: {
+                        y: {
+                            beginAtZero: true,
+                            max: 100
+                        }
+                    },
+                    plugins: {
+                        legend: {
+                            display: false
+                        }
+                    }
+                }
+            });
+        }
+        updateForgettingCurve('passive');
+
+        function scrollToSection(id) {
+            document.getElementById(id).scrollIntoView({
+                behavior: 'smooth'
+            });
+        }
+    </script>
+</body>
+
+</html>
